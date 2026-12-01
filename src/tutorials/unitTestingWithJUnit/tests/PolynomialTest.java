@@ -1,7 +1,7 @@
 package tutorials.unitTestingWithJUnit.tests;
 
-import org.example.Polynomial;
 import org.junit.jupiter.api.Test;
+import tutorials.unitTestingWithJUnit.Polynomial;
 
 import static org.junit.jupiter.api.Assertions.*;
 
