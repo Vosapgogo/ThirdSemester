@@ -1,7 +1,7 @@
 package tutorials.fileIO.test;
 
-import org.example.PositionAndColor;
 import org.junit.jupiter.api.Test;
+import tutorials.fileIO.PositionAndColor;
 
 import java.awt.Color;
 import java.util.Random;
